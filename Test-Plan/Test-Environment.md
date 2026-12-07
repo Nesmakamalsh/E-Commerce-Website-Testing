@@ -11,9 +11,8 @@
 
 | Component | Details |
 |---|---|
-| Operating System | Windows [version] |
+| Operating System | Windows |
 | Browser | Google Chrome |
-| Browser Version | [To be recorded] |
 | Testing Type | Manual |
 | Test Management Tool | Jira + Zephyr |
 
@@ -23,6 +22,3 @@ The application provides predefined demo user accounts for testing different app
 
 Test account details will be maintained in the testing environment notes and will not include any personal credentials.
 
-## Notes
-
-The browser and application versions should be recorded at the time of execution.
