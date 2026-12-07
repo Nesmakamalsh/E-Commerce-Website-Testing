@@ -6,41 +6,39 @@ This document contains the high-level scenarios identified for the SauceDemo app
 ## 1. Login
 
 - Verify login with valid credentials.
-- Verify login with invalid credentials.
-- Verify login with an empty username.
-- Verify login with an empty password.
-- Verify login behaviour for a locked-out user.
+- Verify login with empty credentials.
+- Verify login with a correct user name but a wrong password.
+- Verify login with a wrong user name but a correct password.
+- Verify successful user logout.
 
 ## 2. Products
 
-- Verify that the inventory page is displayed after login.
+- Verify the inventory page visibility and compatibility on different devices (Desktop & Mobile) after login.
 - Verify product names, descriptions, and prices.
+- Verify product details navigation.
 - Verify product sorting by name.
 - Verify product sorting by price.
-- Verify product details navigation.
 
 ## 3. Shopping Cart
 
 - Verify adding a product to the cart.
 - Verify adding multiple products to the cart.
-- Verify removing a product from the cart.
-- Verify cart contents and item count.
-- Verify navigation between the inventory page and cart.
+- Verify removing a product from the cart from the Cart Page.
+- Verify removing a product from the cart from the Inventory Page.
+- Verify the Checkout Button.
+- Verify the Continue Shopping Button
 
 ## 4. Checkout
 
-- Verify checkout navigation.
+- Verify user navigation from the cart page to the Checkout Information page.
 - Verify checkout with valid customer information.
 - Verify validation when required information is missing.
 - Verify checkout overview information.
+- Verify item totals and calculated amounts.
 
 ## 5. Order Completion
 
-- Verify item totals and calculated amounts.
 - Verify successful order completion.
-- Verify the order confirmation message.
+- Verify the order completion page information.
 - Verify returning to the products page after completion.
 
-## Notes
-
-These are initial test scenarios. They will be refined and expanded during application exploration and test case design.
