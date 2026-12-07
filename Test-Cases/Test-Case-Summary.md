@@ -1,11 +1,6 @@
 # SauceDemo – Manual Test Case Catalogue
 
-> **Purpose:** A readable Markdown representation of the manual test cases maintained in Zephyr.  
-> **Source of truth:** Zephyr test cases and the accompanying Excel export.  
-> **Application under test:** https://www.saucedemo.com/  
-> **Testing type:** Manual functional testing
-
-This document provides a concise view of each test case: identifier, objective, priority, preconditions, test data where relevant, and the main test script with expected outcomes. Detailed execution results should be recorded in Zephyr and reflected in the final test report.
+> A readable Markdown representation of the manual test cases maintained in Zephyr.  
 
 ## Test case index
 
@@ -51,13 +46,13 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Launch a browser. | A new browser tab/window is opened. |
-| 2 | Navigate to `https://www.saucedemo.com/`. | The Swag Labs login page is displayed. |
-| 3 | Verify the login page. | The Login button is visible. |
-| 4 | Enter the valid username and password. | Both fields contain the entered credentials. |
-| 5 | Click **Login**. | The Products/Inventory page is displayed. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Launch a browser. | N/A | A new browser tab/window is opened. |
+| 2 | Navigate to `https://www.saucedemo.com/`. | https://www.saucedemo.com/ | The Swag Labs login page is displayed. |
+| 3 | Verify the login page. | N/A | The Login button is visible. |
+| 4 | Enter the valid username and password. | Username: standard_user; Password: secret_sauce | Both fields contain the entered credentials. |
+| 5 | Click **Login**. | N/A | The Products/Inventory page is displayed. |
 
 ### SCRUM-T4 – Login with wrong username but correct password
 
@@ -68,12 +63,12 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Launch a browser and open SauceDemo. | The login page is displayed. |
-| 2 | Verify the login page. | The Login button is visible. |
-| 3 | Enter an invalid username and the valid demo password. | The fields contain the entered values. |
-| 4 | Click **Login**. | Login is rejected and an appropriate invalid-credentials message is displayed. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Launch a browser and open SauceDemo. | https://www.saucedemo.com/ | The login page is displayed. |
+| 2 | Verify the login page. | N/A | The Login button is visible. |
+| 3 | Enter an invalid username and the valid demo password. | Username: invalid_user; Password: secret_sauce | The fields contain the entered values. |
+| 4 | Click **Login**. | N/A | Login is rejected and an appropriate invalid-credentials message is displayed. |
 
 ### SCRUM-T5 – Successful logout
 
@@ -84,13 +79,13 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Open the hamburger navigation menu. | The navigation menu is displayed. |
-| 2 | Click **Logout**. | The logout action is performed. |
-| 3 | Verify the destination page. | The user is redirected to the login page. |
-| 4 | Verify the login page elements. | Username, Password and Login controls are displayed. |
-| 5 | Use the browser Back button. | Protected pages remain inaccessible while the user is logged out. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Open the hamburger navigation menu. | N/A | The navigation menu is displayed. |
+| 2 | Click **Logout**. | N/A | The logout action is performed. |
+| 3 | Verify the destination page. | N/A | The user is redirected to the login page. |
+| 4 | Verify the login page elements. | N/A | Username, Password and Login controls are displayed. |
+| 5 | Use the browser Back button. | N/A | Protected pages remain inaccessible while the user is logged out. |
 
 ### SCRUM-T7 – Login with correct username but wrong password
 
@@ -101,12 +96,12 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Launch a browser and open SauceDemo. | The login page is displayed. |
-| 2 | Verify the login page. | The Login button is visible. |
-| 3 | Enter a valid username and an incorrect password. | The fields contain the entered values. |
-| 4 | Click **Login**. | Login is rejected and an appropriate invalid-credentials message is displayed. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Launch a browser and open SauceDemo. | https://www.saucedemo.com/ | The login page is displayed. |
+| 2 | Verify the login page. | N/A | The Login button is visible. |
+| 3 | Enter a valid username and an incorrect password. | Username: problem_user; Password: secretsauce | The fields contain the entered values. |
+| 4 | Click **Login**. | N/A | Login is rejected and an appropriate invalid-credentials message is displayed. |
 
 ### SCRUM-T8 – Login with empty credentials
 
@@ -117,11 +112,11 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Launch a browser and open SauceDemo. | The login page is displayed. |
-| 2 | Verify the login page. | The Login button is visible. |
-| 3 | Leave both credential fields empty and click **Login**. | Login is prevented and a username-required validation message is displayed. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Launch a browser and open SauceDemo. | N/A | The login page is displayed. |
+| 2 | Verify the login page. | https://www.saucedemo.com/ | The Login button is visible. |
+| 3 | Leave both credential fields empty and click **Login**. | N/A | Login is prevented and a username-required validation message is displayed. |
 
 ---
 
@@ -135,10 +130,10 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Review the product page at a desktop viewport. | Inventory content and controls are laid out correctly. |
-| 2 | Review the product page at a mobile viewport. | Inventory content remains usable and appropriately laid out. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Review the product page at a desktop viewport. | N/A (desktop viewport) | Inventory content and controls are laid out correctly. |
+| 2 | Review the product page at a mobile viewport. | N/A (mobile viewport) | Inventory content remains usable and appropriately laid out. |
 
 ### SCRUM-T10 – Product descriptions, images and prices
 
@@ -148,11 +143,11 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Review product names and descriptions. | Product names and descriptions are visible. |
-| 2 | Review product images. | Product images are displayed. |
-| 3 | Review product prices. | Each product price is displayed correctly beside its purchase control. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Review product names and descriptions. | N/A | Product names and descriptions are visible. |
+| 2 | Review product images. | N/A | Product images are displayed. |
+| 3 | Review product prices. | N/A | Each product price is displayed correctly beside its purchase control. |
 
 ### SCRUM-T11 – Product details page
 
@@ -163,10 +158,10 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Click a product name. | The details page for the selected product opens. |
-| 2 | Review the product information and controls. | Product name, description, price, image, Add to Cart and Back to Products controls are displayed. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Click a product name. | Any available product (e.g. Sauce Labs Backpack) | The details page for the selected product opens. |
+| 2 | Review the product information and controls. | N/A | Product name, description, price, image, Add to Cart and Back to Products controls are displayed. |
 
 ### SCRUM-T12 – Sort products by price (low to high)
 
@@ -176,11 +171,11 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Verify the product sort dropdown. | The sort dropdown is visible. |
-| 2 | Open the dropdown. | The Price (Low to High) option is available. |
-| 3 | Select **Price (Low to High)**. | Products are ordered from the lowest to the highest price. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Verify the product sort dropdown. | N/A | The sort dropdown is visible. |
+| 2 | Open the dropdown. | N/A | The Price (Low to High) option is available. |
+| 3 | Select **Price (Low to High)**. | Price (Low to High) | Products are ordered from the lowest to the highest price. |
 
 ### SCRUM-T13 – Sort products by price (high to low)
 
@@ -190,11 +185,11 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Verify the product sort dropdown. | The sort dropdown is visible. |
-| 2 | Open the dropdown. | The Price (High to Low) option is available. |
-| 3 | Select **Price (High to Low)**. | Products are ordered from the highest to the lowest price. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Verify the product sort dropdown. | N/A | The sort dropdown is visible. |
+| 2 | Open the dropdown. | N/A | The Price (High to Low) option is available. |
+| 3 | Select **Price (High to Low)**. | Price (High to Low) | Products are ordered from the highest to the lowest price. |
 
 ### SCRUM-T14 – Sort products by name (A to Z)
 
@@ -204,11 +199,11 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Verify the product sort dropdown. | The sort dropdown is visible. |
-| 2 | Open the dropdown. | The Name (A to Z) option is available. |
-| 3 | Select **Name (A to Z)**. | Products are displayed in ascending alphabetical order. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Verify the product sort dropdown. | N/A | The sort dropdown is visible. |
+| 2 | Open the dropdown. | N/A | The Name (A to Z) option is available. |
+| 3 | Select **Name (A to Z)**. | Name (A to Z) | Products are displayed in ascending alphabetical order. |
 
 ### SCRUM-T15 – Sort products by name (Z to A)
 
@@ -218,11 +213,11 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Verify the product sort dropdown. | The sort dropdown is visible. |
-| 2 | Open the dropdown. | The Name (Z to A) option is available. |
-| 3 | Select **Name (Z to A)**. | Products are displayed in descending alphabetical order. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Verify the product sort dropdown. | N/A | The sort dropdown is visible. |
+| 2 | Open the dropdown. | N/A | The Name (Z to A) option is available. |
+| 3 | Select **Name (Z to A)**. | Name (Z to A) | Products are displayed in descending alphabetical order. |
 
 ---
 
@@ -237,13 +232,13 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Locate a product. | Product information and Add to Cart control are visible. |
-| 2 | Click **Add to Cart**. | The control changes to Remove. |
-| 3 | Observe the cart badge. | The badge displays `1`. |
-| 4 | Open the cart. | The Shopping Cart page opens. |
-| 5 | Verify the added product. | The selected product and its details are displayed. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Locate a product. | Any available product (e.g. Sauce Labs Backpack) | Product information and Add to Cart control are visible. |
+| 2 | Click **Add to Cart**. | Any available product (e.g. Sauce Labs Backpack) | The control changes to Remove. |
+| 3 | Observe the cart badge. | N/A | The badge displays `1`. |
+| 4 | Open the cart. | N/A | The Shopping Cart page opens. |
+| 5 | Verify the added product. | Any available product (e.g. Sauce Labs Backpack) | The selected product and its details are displayed. |
 
 ### SCRUM-T17 – Remove a product from the inventory page
 
@@ -254,11 +249,11 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Locate the product previously added to the cart. | Its Remove control is displayed. |
-| 2 | Click **Remove**. | The product is removed from the cart. |
-| 3 | Observe the cart badge. | The badge is removed or updated to reflect the remaining cart contents. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Locate the product previously added to the cart. | Any available product (e.g. Sauce Labs Backpack) | Its Remove control is displayed. |
+| 2 | Click **Remove**. | Any available product (e.g. Sauce Labs Backpack) | The product is removed from the cart. |
+| 3 | Observe the cart badge. | N/A | The badge is removed or updated to reflect the remaining cart contents. |
 
 ### SCRUM-T18 – Remove a product from the cart page
 
@@ -269,12 +264,12 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Open the Shopping Cart page. | The cart page opens successfully. |
-| 2 | Locate the selected product. | The product is displayed in the cart. |
-| 3 | Click **Remove**. | The product is removed from the cart. |
-| 4 | Verify the cart contents. | The removed product is no longer displayed. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Open the Shopping Cart page. | N/A | The cart page opens successfully. |
+| 2 | Locate the selected product. | Any available product (e.g. Sauce Labs Backpack) | The product is displayed in the cart. |
+| 3 | Click **Remove**. | Any available product (e.g. Sauce Labs Backpack) | The product is removed from the cart. |
+| 4 | Verify the cart contents. | Any available product (e.g. Sauce Labs Backpack) | The removed product is no longer displayed. |
 
 ### SCRUM-T19 – Add multiple products to the cart
 
@@ -285,13 +280,13 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Add the first product to the cart. | The first product is added successfully. |
-| 2 | Add the second product to the cart. | The second product is added successfully. |
-| 3 | Observe the cart badge. | The badge displays `2`. |
-| 4 | Open the Shopping Cart page. | The cart page opens successfully. |
-| 5 | Verify the cart contents. | Both selected products are displayed. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Add the first product to the cart. | Any available product (e.g. Sauce Labs Backpack) | The first product is added successfully. |
+| 2 | Add the second product to the cart. | Any available product (e.g. Sauce Labs Bike Light) | The second product is added successfully. |
+| 3 | Observe the cart badge. | N/A | The badge displays `2`. |
+| 4 | Open the Shopping Cart page. | N/A | The cart page opens successfully. |
+| 5 | Verify the cart contents. | e.g. Sauce Labs Backpack and Sauce Labs Bike Light | Both selected products are displayed. |
 
 ### SCRUM-T20 – Continue shopping
 
@@ -301,10 +296,10 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Open the Shopping Cart page. | The cart page opens successfully. |
-| 2 | Click **Continue Shopping**. | The user is redirected to the Inventory page. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Open the Shopping Cart page. | N/A | The cart page opens successfully. |
+| 2 | Click **Continue Shopping**. | N/A | The user is redirected to the Inventory page. |
 
 ### SCRUM-T21 – Checkout button navigation
 
@@ -314,11 +309,11 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Open the Shopping Cart page. | The cart page opens successfully. |
-| 2 | Click **Checkout**. | The Checkout Information page opens. |
-| 3 | Review the checkout form. | First Name, Last Name, Postal Code and Continue controls are displayed. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Open the Shopping Cart page. | N/A | The cart page opens successfully. |
+| 2 | Click **Checkout**. | N/A | The Checkout Information page opens. |
+| 3 | Review the checkout form. | N/A | First Name, Last Name, Postal Code and Continue controls are displayed. |
 
 ---
 
@@ -332,12 +327,12 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Click **Checkout**. | The checkout process is initiated. |
-| 2 | Verify page navigation. | The Checkout Information page is displayed. |
-| 3 | Verify the form fields. | First Name, Last Name and Postal Code fields are displayed. |
-| 4 | Verify the action buttons. | Continue and Cancel buttons are displayed and enabled. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Click **Checkout**. | N/A | The checkout process is initiated. |
+| 2 | Verify page navigation. | N/A | The Checkout Information page is displayed. |
+| 3 | Verify the form fields. | N/A | First Name, Last Name and Postal Code fields are displayed. |
+| 4 | Verify the action buttons. | N/A | Continue and Cancel buttons are displayed and enabled. |
 
 ### SCRUM-T23 – Checkout with valid customer information
 
@@ -348,13 +343,13 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Enter a first name. | The value is accepted. |
-| 2 | Enter a last name. | The value is accepted. |
-| 3 | Enter a postal code. | The value is accepted. |
-| 4 | Click **Continue**. | The system validates the entered information. |
-| 5 | Verify page navigation. | The Checkout Overview page is displayed. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Enter a first name. | First name: Nesma | The value is accepted. |
+| 2 | Enter a last name. | Last name: Shabaan | The value is accepted. |
+| 3 | Enter a postal code. | Postal code: 10001 | The value is accepted. |
+| 4 | Click **Continue**. | N/A | The system validates the entered information. |
+| 5 | Verify page navigation. | N/A | The Checkout Overview page is displayed. |
 
 ### SCRUM-T24 – Validation when first name is missing
 
@@ -365,13 +360,13 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Leave First Name blank. | The field remains empty. |
-| 2 | Enter a last name. | The value is accepted. |
-| 3 | Enter a postal code. | The value is accepted. |
-| 4 | Click **Continue**. | Checkout is prevented. |
-| 5 | Verify the validation message. | A first-name-required message is displayed. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Leave First Name blank. | N/A (leave blank) | The field remains empty. |
+| 2 | Enter a last name. | Last name: Smith | The value is accepted. |
+| 3 | Enter a postal code. | Postal code: 10001 | The value is accepted. |
+| 4 | Click **Continue**. | N/A | Checkout is prevented. |
+| 5 | Verify the validation message. | N/A | A first-name-required message is displayed. |
 
 ### SCRUM-T25 – Checkout overview displays selected products
 
@@ -381,12 +376,12 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Review the products on the overview page. | All products added to the cart are displayed. |
-| 2 | Verify product names. | Names match the cart contents. |
-| 3 | Verify product prices. | Prices match the cart values. |
-| 4 | Verify product quantities. | The correct quantity is displayed for each product. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Review the products on the overview page. | N/A | All products added to the cart are displayed. |
+| 2 | Verify product names. | N/A | Names match the cart contents. |
+| 3 | Verify product prices. | N/A | Prices match the cart values. |
+| 4 | Verify product quantities. | N/A | The correct quantity is displayed for each product. |
 
 ### SCRUM-T26 – Item subtotal calculation
 
@@ -397,12 +392,12 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Identify the first product price. | The price is displayed correctly. |
-| 2 | Identify the second product price. | The price is displayed correctly. |
-| 3 | Calculate the expected subtotal. | The expected subtotal is determined from the product prices. |
-| 4 | Compare the displayed Item Total with the calculated subtotal. | The displayed Item Total matches the calculated subtotal. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Identify the first product price. | Product 1 price: $29.99 | The price is displayed correctly. |
+| 2 | Identify the second product price. | Product 2 price: $9.99 | The price is displayed correctly. |
+| 3 | Calculate the expected subtotal. | Expected subtotal: $39.98 | The expected subtotal is determined from the product prices. |
+| 4 | Compare the displayed Item Total with the calculated subtotal. | Expected subtotal: $39.98 | The displayed Item Total matches the calculated subtotal. |
 
 ---
 
@@ -416,13 +411,13 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Click **Finish**. | Order submission begins. |
-| 2 | Wait for the completion page. | The order completion page is displayed. |
-| 3 | Verify the confirmation header. | “Thank you for your order!” is displayed. |
-| 4 | Verify completion status. | The order is shown as successfully completed. |
-| 5 | Check the exported/PDF order action, if available in the tested application version. | The expected order document is displayed or downloaded. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Click **Finish**. | N/A | Order submission begins. |
+| 2 | Wait for the completion page. | N/A | The order completion page is displayed. |
+| 3 | Verify the confirmation header. | N/A | “Thank you for your order!” is displayed. |
+| 4 | Verify completion status. | N/A | The order is shown as successfully completed. |
+| 5 | Check the exported/PDF order action, if available in the tested application version. | N/A | The expected order document is displayed or downloaded. |
 
 ### SCRUM-T28 – Order completion page information
 
@@ -432,15 +427,15 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Reach the order completion page after clicking Finish. | The completion page is displayed. |
-| 2 | Verify the confirmation header. | “Thank you for your order!” is displayed. |
-| 3 | Verify completion status. | The order is shown as successfully completed. |
-| 4 | Check the exported/PDF order action, if available in the tested application version. | The expected order document is displayed or downloaded. |
-| 5 | Verify the completion icon. | The completion icon is displayed. |
-| 6 | Verify the confirmation/dispatch message. | The order information message is displayed. |
-| 7 | Verify the Back Home button. | Back Home is displayed and enabled. |
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Reach the order completion page after clicking Finish. | N/A | The completion page is displayed. |
+| 2 | Verify the confirmation header. | N/A | “Thank you for your order!” is displayed. |
+| 3 | Verify completion status. | N/A | The order is shown as successfully completed. |
+| 4 | Check the exported/PDF order action, if available in the tested application version. | N/A | The expected order document is displayed or downloaded. |
+| 5 | Verify the completion icon. | N/A | The completion icon is displayed. |
+| 6 | Verify the confirmation/dispatch message. | N/A | The order information message is displayed. |
+| 7 | Verify the Back Home button. | N/A | Back Home is displayed and enabled. |
 
 ### SCRUM-T29 – Return to products after order completion
 
@@ -450,29 +445,11 @@ This document provides a concise view of each test case: identifier, objective, 
 
 **Test script**
 
-| Step | Action | Expected result |
-|---:|---|---|
-| 1 | Reach the order completion page. | The completion page is displayed. |
-| 2 | Verify the confirmation header and completion status. | The order confirmation is displayed. |
-| 3 | Click **Back Home**. | Navigation is initiated. |
-| 4 | Verify page navigation. | The user is redirected to the Inventory page. |
-| 5 | Verify the inventory page contents. | The product catalogue is displayed. |
-
----
-
-## Notes and review points
-
-These notes preserve the intent of the Zephyr export while highlighting items to verify before treating the suite as final:
-
-1. **Login terminology:** SauceDemo uses a username, not an email address. SCRUM-T1's objective should therefore say “valid username and password.”
-2. **Invalid username data:** Use a deliberately invalid username such as `invalid_user`; do not use a personal name unless it is intentionally the test input.
-3. **Error-message wording:** Confirm the exact message displayed by the current application and assert the observed wording in Zephyr.
-4. **Responsive layout:** SCRUM-T9 includes mobile viewport coverage. Record the browser/device emulation used, and distinguish responsive layout checks from testing on a physical mobile device.
-5. **PDF order action:** SCRUM-T27 and SCRUM-T28 include a “Generate PDF order” action. Verify that this control exists in the version of SauceDemo you are testing. If it is not present, do not report it as a defect without first confirming the intended application build; revise or remove that step if it is outside the actual application scope.
-6. **Checkout validation:** The source export includes missing First Name coverage. Consider adding separate cases for missing Last Name and missing Postal Code if those are in your planned scope.
-7. **Execution status:** This catalogue describes test design only. It does not imply that any test has passed or failed. Record actual outcomes in the Zephyr Test Cycle.
-
-## Relationship to the Excel export
-
-The accompanying Excel file contains the Zephyr-exported test case data. This Markdown catalogue is intended as a human-readable overview for GitHub; use the Excel export and Zephyr records for the full structured test-case fields and execution history.
+| Step | Action | Test Data | Expected result |
+|---:|---|---|---|
+| 1 | Reach the order completion page. | N/A | The completion page is displayed. |
+| 2 | Verify the confirmation header and completion status. | N/A | The order confirmation is displayed. |
+| 3 | Click **Back Home**. | N/A | Navigation is initiated. |
+| 4 | Verify page navigation. | N/A | The user is redirected to the Inventory page. |
+| 5 | Verify the inventory page contents. | N/A | The product catalogue is displayed. |
 
