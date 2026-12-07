@@ -87,4 +87,3 @@ Test execution reports, defect summaries, and supporting evidence are added to t
 
 ## Author
 Nesma Kamal Ahmed Mohamed Shabaan, kamalnosa144@gmail.com
-Nesma Shabaan
