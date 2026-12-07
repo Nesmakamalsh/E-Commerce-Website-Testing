@@ -45,7 +45,7 @@ Customer registration and account deletion were excluded because they are not su
 | Resolved defects | [0] |
 | Retested defects | [0] |
 
-There's one defect, SCRUM-20 Bug; see its details in Bug-Reports in this repo.
+There's one defect, SCRUM-20 Bug; see its details in Bug-Reports\.
 It comes from SauceDemo, as it's a platform for intent-driven test authoring, execution, and analysis, so orders don’t proceed past this stage.
 
 
