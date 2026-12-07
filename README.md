@@ -35,8 +35,6 @@ The initial testing scope includes:
 - Order Overview
 - Order Completion
 
-Additional scenarios will be included based on exploratory testing.
-
 ## Testing Approach
 
 1. Explore the application and identify its main functionalities.
@@ -53,30 +51,30 @@ Additional scenarios will be included based on exploratory testing.
 
 Test cases are designed, organized, and maintained in Zephyr.
 
-Exported test cases and their summaries will be stored in the `Test-Cases/` directory.
+Exported test cases and their summaries are stored in the `Test-Cases/` directory.
 
 ## Test Execution Results
 
 | Metric | Result |
 |---|---:|
-| Total Test Cases | Pending |
-| Passed | Pending |
-| Failed | Pending |
-| Blocked | Pending |
-| Not Executed | Pending |
+| Total Test Cases | 26 |
+| Passed | 23 |
+| Failed | 3 |
+| Blocked | 0 |
+| Not Executed | 0 |
 
 ## Defect Summary
 
 | Metric | Result |
 |---|---:|
-| Total Defects | Pending |
-| Open | Pending |
-| Resolved | Pending |
-| Closed | Pending |
+| Total Defects | 1 |
+| Open | 1 |
+| Resolved | 0 |
+| Closed | 0 |
 
 ## Test Reports
 
-Test execution reports, defect summaries, and supporting evidence will be added to the `Test-Reports/` directory.
+Test execution reports, defect summaries, and supporting evidence are added to the `Test-Reports/` directory.
 
 ## Repository Structure
 
@@ -87,10 +85,6 @@ Test execution reports, defect summaries, and supporting evidence will be added 
 - `Bug-Reports/` – Defect documentation
 - `Test-Reports/` – Final reports and evidence
 
-## Project Status
-
-In Progress
-
 ## Author
-
+Nesma Kamal Ahmed Mohamed Shabaan, kamalnosa144@gmail.com
 Nesma Shabaan
