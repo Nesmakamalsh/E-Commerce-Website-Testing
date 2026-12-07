@@ -1,60 +1,55 @@
+# E\-Commerce\-Website\-Testing Home
 
-# Test Plan
+# Test Plan – SauceDemo Manual Testing
 
-## 1. Objective
+## Objective
 
-The objective of this project is to evaluate the functionality, reliability, and usability of the SauceDemo e-commerce web application through structured manual testing.
+To evaluate the main e-commerce workflows of the [SauceDemo](https://www.saucedemo.com/) web application through structured manual testing.
 
-## 2. Testing Scope
+## Scope
 
-Testing will cover:
 - Login and authentication
-- Product inventory
+- Product listing and product details
 - Product sorting
-- Shopping cart
-- Checkout information
-- Order overview
-- Order completion
+- Shopping cart operations
+- Checkout information and validation
+- Order overview and completion
 
-## 3. Testing Types
+## Out of Scope
 
-- Functional Testing
-- Positive Testing
-- Negative Testing
-- Boundary Value Testing
-- Validation Testing
-- Exploratory Testing
-- Regression Testing
+- Customer registration and account deletion
+- Payment gateway integration with real payment providers
+- Backend/API testing
+- Performance and security testing
 
-## 4. Test Approach
+## Test Approach
 
-Test cases will be designed and managed in Jira using Zephyr Test Management. Test execution will be performed manually, and defects will be documented and tracked in Jira.
+Functional black-box manual testing using positive and negative test scenarios. Test cases will be managed and executed in Zephyr, while defects will be documented and tracked in Jira.
 
-## 5. Entry Criteria
+## Test Environment
 
-- Application is accessible.
-- Testing environment is available.
-- Test scenarios have been identified.
-- Test data is available.
+- Application: <https://www.saucedemo.com/> 
+- Browser: Google Chrome
+- Operating system: Windows
+- Testing type: Manual functional testing
+- Test accounts: predefined SauceDemo accounts
 
-## 6. Exit Criteria
+## Entry Criteria
 
-- Planned test cases have been executed.
-- Execution results have been recorded.
-- Identified defects have been documented.
-- Final test report has been prepared.
+- Test cases reviewed and organised.
+- Test environment accessible.
+- Test data available.
+- Test cycle created and linked to this plan.
 
-## 7. Deliverables
+## Exit Criteria
 
-- Test plan
-- Test scenarios
-- Test cases
-- Test execution results
-- Defect reports
-- Final test report
+- All planned test cases have an execution result.
+- Failed tests have been investigated.
+- Relevant defects have been recorded and linked.
+- Retesting has been completed where applicable.
+- Final execution results and report have been documented.
 
-## 8. Risks and Limitations
+## Risks and Limitations
 
-- The application is a demo environment.
-- Application behaviour may be intentionally altered for certain test accounts.
-- Application availability and behaviour may change over time.
+SauceDemo is a demonstration application. Some account behaviours are intentionally designed for testing purposes and should not automatically be classified as product defects.
+
