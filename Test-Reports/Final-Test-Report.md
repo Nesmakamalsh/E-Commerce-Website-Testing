@@ -29,25 +29,25 @@ Customer registration and account deletion were excluded because they are not su
 
 | Metric | Result |
 |---|---:|
-| Total test cases in cycle | [N] |
-| Passed | [N] |
-| Failed | [N] |
-| Blocked | [N] |
-| Not Executed | [N] |
-| Execution Completion | [N]% |
-
-Execution Completion = Executed test cases / Total test cases × 100.
+| Total test cases in cycle | [26] |
+| Passed | [23] |
+| Failed | [3] |
+| Blocked | [0] |
+| Not Executed | [0] |
+| Execution Completion | [100]% |
 
 ## 4. Defect Summary
 
 | Metric | Result |
 |---|---:|
-| Total confirmed defects | [N] |
-| Open defects | [N] |
-| Resolved defects | [N] |
-| Retested defects | [N] |
+| Total confirmed defects | [1] |
+| Open defects | [1] |
+| Resolved defects | [0] |
+| Retested defects | [0] |
 
-Add a short explanation of any important defects and their impact. If no confirmed defects were found, state that explicitly.
+There's one defect, SCRUM-20 Bug; see its details in Bug-Reports in this repo.
+It comes from SauceDemo, a platform for intent-driven test authoring, execution, and analysis, so orders don’t proceed past this stage.
+
 
 ## 5. Test Environment
 
@@ -64,17 +64,4 @@ Jira work items were linked to the corresponding Zephyr test cases to maintain t
 
 A Test Plan and Test Cycle were created to organise and monitor execution.
 
-## 7. Conclusion
 
-Summarise the actual test results, important observations, limitations, and any outstanding failures or blocked tests.
-
-The conclusion should reflect the evidence collected during the execution and should not claim that the application is defect-free unless the testing scope and evidence support that conclusion.
-
-## 8. Supporting Evidence
-
-- Test Plan
-- Test Cycle
-- Test Case Library
-- Test Execution Results
-- Traceability Matrix
-- Defect Reports, if applicable
